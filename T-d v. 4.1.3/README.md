@@ -1,1 +1,1 @@
-The profile was created to run T-d on antiX-26_386-core and SysVinit.
+Profiles for transmission-daemon.
