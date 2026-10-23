@@ -74,7 +74,7 @@
   /usr/lib/libnss_myhostname.so.* mr,
   /usr/lib/libunistring.so.5.*.* mr,
   /usr/lib/locale/** mr,
-  /usr/lib/gcc/i686-pc-linux-gnu/15/libstdc++.so.6.*.* mr,
-  /usr/lib/gcc/i686-pc-linux-gnu/15/libgcc_s.so.1 mr,
+  /usr/lib/gcc/i686-pc-linux-gnu/16/libstdc++.so.6.*.* mr,
+  /usr/lib/gcc/i686-pc-linux-gnu/16/libgcc_s.so.1 mr,
 }
 
