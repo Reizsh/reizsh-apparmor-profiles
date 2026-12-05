@@ -37,7 +37,7 @@
   /usr/share/transmission/public_html/** r,
   /var/log/transmission/transmission.log w,
   /var/lib/transmission/** r,
-  /var/lib/transmission/config/** wm,
+  /var/lib/transmission/config/** wmk,
   /var/cache/transmission-daemon/** rw,
   /srv/torrents/** rw,
   /mnt/td/** rw,
@@ -77,4 +77,3 @@
   /usr/lib/gcc/i686-pc-linux-gnu/16/libstdc++.so.6.*.* mr,
   /usr/lib/gcc/i686-pc-linux-gnu/16/libgcc_s.so.1 mr,
 }
-
